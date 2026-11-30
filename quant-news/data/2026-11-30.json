@@ -1,0 +1,83 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "label": "Lunes, 30 de noviembre de 2026",
+  "eyebrow": "Edición del lunes",
+  "headline": "Dólar, petróleo y financiación de la inteligencia artificial",
+  "intro": "Buenos días.\nHoy es lunes, treinta de noviembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nHoy revisaremos la fortaleza del dólar, la debilidad industrial china y la competencia por capital de las empresas de inteligencia artificial.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy. La debilidad industrial china, la fortaleza del dólar y la competencia por capital en Estados Unidos muestran distintos canales de transmisión hacia los mercados emergentes. Para Colombia, el precio del petróleo y el tipo de cambio pueden afectar ingresos externos y costos empresariales; en Meta y la Orinoquía, la inversión petrolera y los proveedores locales son canales potenciales, no impactos comprobados hoy.\nTres señales para vigilar durante la jornada. Primera, el rendimiento del bono estadounidense a diez años y el índice del dólar. Segunda, el precio del petróleo Brent. Tercera, la publicación de inflación nacional alemana, prevista para las ocho de la mañana de Colombia.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.",
+  "stories": [
+    {
+      "id": "2026-11-30-1",
+      "title": "Noticia 1 de 8. El dólar se acerca a un máximo de veinte meses",
+      "category": "Mercados",
+      "region": "Estados Unidos",
+      "text": "Reuters informó que el índice del dólar avanzó hasta ciento cuatro coma diecinueve, en medio de expectativas de una política monetaria estadounidense más restrictiva. Un dólar fuerte podría encarecer las importaciones y el servicio de deuda externa en Colombia, aunque el peso también responde a factores locales.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-2",
+      "title": "Noticia 2 de 8. El petróleo rebota, pero apunta a una pérdida mensual",
+      "category": "Energía",
+      "region": "Global",
+      "text": "El petróleo repuntó este lunes, aunque se encaminaba a su primera caída mensual en cinco meses, mientras continuaban las exportaciones de Oriente Medio. Para Colombia y Meta, una caída sostenida del crudo podría reducir ingresos de exportación y afectar la inversión petrolera; el rebote de hoy no elimina ese riesgo.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-3",
+      "title": "Noticia 3 de 8. La industria china continúa en contracción",
+      "category": "Macroeconomía",
+      "region": "China",
+      "text": "El índice oficial de gestores de compras manufactureras de China pasó de cuarenta y nueve coma tres a cuarenta y nueve coma cuatro en noviembre, todavía por debajo del umbral de cincuenta. Una demanda industrial débil podría limitar las compras de materias primas y afectar a economías exportadoras.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-4",
+      "title": "Noticia 4 de 8. Bancos chinos reducirían la remuneración de depósitos interbancarios",
+      "category": "Finanzas",
+      "region": "China",
+      "text": "Según fuentes consultadas por Reuters, grandes bancos chinos reducirían la tasa de depósitos interbancarios a la vista del uno coma cuatro al uno coma veinticinco por ciento desde el martes. La medida podría aliviar costos de financiación bancaria, pero no garantiza una recuperación del crédito ni de la demanda.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-5",
+      "title": "Noticia 5 de 8. Las grandes emisiones de acciones de IA cambian el equilibrio bursátil",
+      "category": "Inteligencia artificial",
+      "region": "Estados Unidos",
+      "text": "Reuters señala que la emisión neta de acciones estadounidenses alcanzó seiscientos doce mil ochocientos millones de dólares en el segundo trimestre, según datos de la Reserva Federal. Las grandes salidas a bolsa aumentan la oferta de títulos y la competencia por capital, aunque esto no implica necesariamente una caída bursátil.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-6",
+      "title": "Noticia 6 de 8. Bancos europeos y asiáticos buscan mayor control de sus datos",
+      "category": "Fintech",
+      "region": "Europa y Asia",
+      "text": "Reuters informó que grandes bancos planean invertir en infraestructura de nube soberana y centros de datos locales. La estrategia busca reducir dependencia de proveedores estadounidenses y fortalecer el control de información; para las entidades colombianas, plantea la conveniencia de evaluar concentración tecnológica y continuidad operativa.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-7",
+      "title": "Noticia 7 de 8. Las ventas minoristas alemanas crecen menos de lo esperado",
+      "category": "Macroeconomía",
+      "region": "Europa",
+      "text": "Las ventas minoristas de Alemania aumentaron medio punto porcentual en octubre frente al mes anterior, por debajo del uno coma cinco por ciento esperado por analistas consultados por Reuters. La debilidad del consumo podría limitar la recuperación europea y la demanda de bienes importados.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/"
+    },
+    {
+      "id": "2026-11-30-8",
+      "title": "Noticia 8 de 8. La inflación disminuye en varios estados alemanes",
+      "category": "Macroeconomía",
+      "region": "Europa",
+      "text": "Los datos preliminares de varios estados alemanes muestran una moderación de la inflación en noviembre; en Baviera pasó del dos coma ocho al dos coma seis por ciento. La cifra nacional aún estaba pendiente al corte y será relevante para las expectativas sobre el Banco Central Europeo y los costos de financiación.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
+    }
+  ]
+}
