@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-11-25",
+  "latest": "2026-12-11",
   "editions": [
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "label": "Viernes, 11 de diciembre de 2026",
+      "headline": "Inflación, financiación tecnológica y negociación salarial en Colombia",
+      "stories": 7
+    },
     {
       "id": "2026-11-25",
       "date": "2026-11-25",
