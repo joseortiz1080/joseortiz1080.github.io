@@ -1,34 +1,31 @@
 Buenos días.
-Hoy es miércoles, veinticinco de noviembre de dos mil veintiséis.
+Hoy es viernes, once de diciembre de dos mil veintiséis.
 Comienza una nueva jornada y el mundo sigue moviéndose.
 Mientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.
 Hoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.
-Hoy revisaremos el retroceso tecnológico en Wall Street, los posibles nuevos aranceles estadounidenses y el ascenso del dólar en Colombia.
+Hoy revisaremos la inflación estadounidense, la presión sobre las acciones tecnológicas y las propuestas salariales en Colombia.
 Esto es QUANT News, tu informe de inteligencia para comenzar el día.
 Estas son las noticias que vale la pena conocer.
 
-Noticia 1 de 8. Wall Street vuelve a retroceder en tecnología.
-El Nasdaq perdió uno coma cuarenta y ocho por ciento el martes, el S y P quinientos cayó medio punto porcentual y el Dow Jones ganó cero coma ochenta y cinco por ciento. Nvidia retrocedió cinco coma nueve por ciento. La divergencia muestra que la presión no fue uniforme; una caída persistente podría reducir el apetito por activos emergentes.
+Noticia 1 de 7. La inflación estadounidense alcanza el 3,7 % anual.
+Los precios al consumidor disminuyeron cero coma uno por ciento en noviembre frente a octubre, pero aumentaron tres coma siete por ciento en doce meses. La gasolina cayó ocho coma seis por ciento en el mes. La inflación anual sigue siendo relevante para las decisiones de tasas y el costo de financiación internacional.
 
-Noticia 2 de 8. Estados Unidos prepara posibles aranceles para dieciséis socios.
-Reuters informó, citando fuentes conocedoras, que Washington prepara los resultados de una investigación sobre exceso de capacidad industrial y posibles nuevos aranceles. No se trata todavía de tarifas definitivas verificadas. Su aplicación podría alterar costos de importación y cadenas de suministro.
+Noticia 2 de 7. Wall Street cae cerca del 3 % durante la sesión.
+Reuters informó que los principales índices caían cerca del tres por ciento durante la tarde del jueves, mientras Nscale suspendía trabajos en un centro de datos de Virginia Occidental mientras buscaba financiación. No es un dato de cierre. La dificultad para financiar infraestructura de inteligencia artificial puede afectar a proveedores y valoraciones tecnológicas.
 
-Noticia 3 de 8. La inteligencia artificial entra en el debate monetario de la Reserva Federal.
-Reuters documentó que varios funcionarios de la Reserva Federal consideran que la inversión en inteligencia artificial puede presionar la capacidad productiva y los precios a corto plazo. Los beneficios de productividad podrían llegar después. Una política monetaria más restrictiva encarecería el crédito, pero no se ha anunciado una nueva decisión de tasas.
+Noticia 3 de 7. Aumentan las solicitudes de subsidio por desempleo en Estados Unidos.
+Las solicitudes iniciales aumentaron en doce mil hasta ciento noventa y tres mil en la semana terminada el cinco de diciembre. El dato ayuda a evaluar la fortaleza del empleo y las perspectivas de política monetaria, sin demostrar por sí solo una recesión.
 
-Noticia 4 de 8. Fitch mantiene neutral su perspectiva soberana mundial.
-Fitch proyecta un crecimiento mundial cercano al dos coma cinco por ciento para dos mil veintisiete y advierte sobre deuda y costos financieros elevados. Es una previsión, no un resultado observado. Para Colombia, el riesgo relevante es el costo de refinanciar deuda en mercados internacionales.
+Noticia 4 de 7. Broadcom informa un fuerte crecimiento de sus ingresos.
+Broadcom informó ingresos trimestrales de treinta y cinco mil cuatrocientos millones de dólares, un aumento interanual del noventa y siete por ciento. El crecimiento muestra demanda de infraestructura tecnológica, aunque no garantiza que todos los proyectos de inteligencia artificial sean rentables.
 
-Noticia 5 de 8. Alemania crece menos de lo estimado.
-La oficina estadística alemana revisó el crecimiento del tercer trimestre a cero coma uno por ciento frente al trimestre anterior, desde cero coma dos por ciento. Exportaciones y ventas minoristas más débiles explicaron la revisión. Una demanda europea débil podría limitar oportunidades exportadoras, sin demostrar una pérdida concreta para Colombia.
+Noticia 5 de 7. Vanke busca ampliar nuevamente el plazo de una deuda.
+Reuters informó, citando fuentes, que la inmobiliaria Vanke busca extender por tres años una obligación con vencimiento el veintiocho de diciembre, con un pago inicial del cinco por ciento. La propuesta no equivale a un acuerdo aprobado. Las dificultades inmobiliarias pueden limitar la demanda china de materias primas.
 
-Noticia 6 de 8. Europa estudia un fondo tecnológico de hasta cincuenta mil millones de euros.
-Reuters recogió información del Financial Times sobre un posible fondo europeo para reducir la dependencia tecnológica de Estados Unidos y China. La cifra corresponde a un plan en discusión, no a desembolsos realizados. Su materialización podría ampliar las fuentes de financiación de empresas tecnológicas europeas.
+Noticia 6 de 7. Empresarios y sindicatos presentan propuestas salariales en Colombia.
+Los gremios empresariales propusieron un incremento del seis coma setenta y siete por ciento y los sindicatos solicitaron el dieciséis por ciento. Son propuestas, no un salario aprobado. El resultado influirá en el poder adquisitivo de los hogares y en los presupuestos de nómina de las empresas.
 
-Noticia 7 de 8. China y Estados Unidos dialogan sobre comercio agrícola.
-El Ministerio de Comercio chino informó de la primera reunión del grupo bilateral de agricultura, celebrada en Pekín el lunes y martes. Se discutieron regulación, acceso a mercados y comercio, sin anunciar concesiones específicas. Los cambios futuros podrían modificar la competencia agrícola internacional.
+Noticia 7 de 7. Un acelerador de partículas prueba un nuevo material superconductor.
+Jefferson Lab informó que un módulo con componentes recubiertos de una aleación de niobio y estaño aceleró electrones hasta siete coma uno millones de electronvoltios a cuatro coma tres kelvin. El avance podría reducir exigencias de refrigeración en futuros aceleradores, con aplicaciones potenciales en investigación y producción de isótopos médicos.
 
-Noticia 8 de 8. El dólar oficial colombiano sube dos coma cuarenta y seis por ciento.
-La tasa representativa del mercado vigente hoy es de tres mil quinientos noventa y dos pesos con tres centavos por dólar, ochenta y seis pesos con once centavos más que ayer. La cifra coincide en Colombia.com y La República. Una depreciación sostenida encarecería importaciones y deudas en dólares, aunque puede favorecer ingresos de exportadores.
-
-El hilo conductor de hoy. La volatilidad tecnológica, el debate monetario estadounidense y la perspectiva de Fitch conectan por el costo del capital y la capacidad de financiar inversiones. Colombia recibe estos riesgos a través de los mercados de deuda y divisas; el aumento de la tasa representativa es un hecho, pero no demuestra una causa única. En Meta y la Orinoquía, el tipo de cambio puede afectar insumos importados y los ingresos en pesos del sector petrolero, sin que se haya verificado un efecto local nuevo. Tres señales para vigilar: primera, el informe estadounidense de inflación del consumo personal y los rendimientos del Tesoro; segunda, el Nasdaq y los anuncios oficiales sobre aranceles; tercera, el dólar frente al peso y el Brent. Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.
+El hilo conductor de hoy. La inflación estadounidense y las dificultades de financiación de centros de datos muestran por qué el costo del capital importa incluso cuando crecen los ingresos de proveedores tecnológicos. En Colombia, las condiciones financieras internacionales pueden afectar el crédito y el tipo de cambio, mientras la negociación salarial incide directamente en los presupuestos laborales. En Meta y la Orinoquía, estos canales pueden influir en la inversión agroindustrial y los costos de contratación, sin que se hayan comprobado efectos regionales específicos. Tres señales para vigilar durante la jornada: primera, los rendimientos de los bonos estadounidenses a diez años; segunda, la evolución del Nasdaq; y tercera, los resultados de las reuniones de concertación salarial en Colombia. Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas un excelente viernes.
