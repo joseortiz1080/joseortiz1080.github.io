@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "label": "Viernes, 11 de diciembre de 2026",
+  "eyebrow": "Edición del viernes",
+  "headline": "Inflación, financiación tecnológica y negociación salarial en Colombia",
+  "intro": "Buenos días.\nHoy es viernes, once de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nHoy revisaremos la inflación estadounidense, la presión sobre las acciones tecnológicas y las propuestas salariales en Colombia.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy. La inflación estadounidense y las dificultades de financiación de centros de datos muestran por qué el costo del capital importa incluso cuando crecen los ingresos de proveedores tecnológicos. En Colombia, las condiciones financieras internacionales pueden afectar el crédito y el tipo de cambio, mientras la negociación salarial incide directamente en los presupuestos laborales. En Meta y la Orinoquía, estos canales pueden influir en la inversión agroindustrial y los costos de contratación, sin que se hayan comprobado efectos regionales específicos. Tres señales para vigilar durante la jornada: primera, los rendimientos de los bonos estadounidenses a diez años; segunda, la evolución del Nasdaq; y tercera, los resultados de las reuniones de concertación salarial en Colombia. Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas un excelente viernes.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "La inflación estadounidense alcanza el 3,7 % anual",
+      "category": "Macroeconomía",
+      "region": "Estados Unidos",
+      "text": "Los precios al consumidor disminuyeron cero coma uno por ciento en noviembre frente a octubre, pero aumentaron tres coma siete por ciento en doce meses. La gasolina cayó ocho coma seis por ciento en el mes. La inflación anual sigue siendo relevante para las decisiones de tasas y el costo de financiación internacional.",
+      "source": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+    },
+    {
+      "id": 2,
+      "title": "Wall Street cae cerca del 3 % durante la sesión",
+      "category": "Mercados",
+      "region": "Estados Unidos",
+      "text": "Reuters informó que los principales índices caían cerca del tres por ciento durante la tarde del jueves, mientras Nscale suspendía trabajos en un centro de datos de Virginia Occidental mientras buscaba financiación. No es un dato de cierre. La dificultad para financiar infraestructura de inteligencia artificial puede afectar a proveedores y valoraciones tecnológicas.",
+      "source": "Reuters / MarketScreener",
+      "url": "https://www.marketscreener.com/news/wall-st-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen-ce7850d8db80ff25"
+    },
+    {
+      "id": 3,
+      "title": "Aumentan las solicitudes de subsidio por desempleo en Estados Unidos",
+      "category": "Macroeconomía",
+      "region": "Estados Unidos",
+      "text": "Las solicitudes iniciales aumentaron en doce mil hasta ciento noventa y tres mil en la semana terminada el cinco de diciembre. El dato ayuda a evaluar la fortaleza del empleo y las perspectivas de política monetaria, sin demostrar por sí solo una recesión.",
+      "source": "Reuters / Fidelity",
+      "url": "https://www.fidelity.com/news/article/us-economy/202612100843RTRSNEWSCOMBINED_KBN3XF1UX-OUSBS_1"
+    },
+    {
+      "id": 4,
+      "title": "Broadcom informa un fuerte crecimiento de sus ingresos",
+      "category": "Tecnología",
+      "region": "Estados Unidos",
+      "text": "Broadcom informó ingresos trimestrales de treinta y cinco mil cuatrocientos millones de dólares, un aumento interanual del noventa y siete por ciento. El crecimiento muestra demanda de infraestructura tecnológica, aunque no garantiza que todos los proyectos de inteligencia artificial sean rentables.",
+      "source": "Broadcom / PRNewswire",
+      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+    },
+    {
+      "id": 5,
+      "title": "Vanke busca ampliar nuevamente el plazo de una deuda",
+      "category": "Finanzas",
+      "region": "China",
+      "text": "Reuters informó, citando fuentes, que la inmobiliaria Vanke busca extender por tres años una obligación con vencimiento el veintiocho de diciembre, con un pago inicial del cinco por ciento. La propuesta no equivale a un acuerdo aprobado. Las dificultades inmobiliarias pueden limitar la demanda china de materias primas.",
+      "source": "Reuters / MarketScreener",
+      "url": "https://ca.marketscreener.com/news/china-vanke-seeks-second-extension-on-yuan-note-due-december-28-sources-say-ce7850d8df88f32c"
+    },
+    {
+      "id": 6,
+      "title": "Empresarios y sindicatos presentan propuestas salariales en Colombia",
+      "category": "Economía",
+      "region": "Colombia",
+      "text": "Los gremios empresariales propusieron un incremento del seis coma setenta y siete por ciento y los sindicatos solicitaron el dieciséis por ciento. Son propuestas, no un salario aprobado. El resultado influirá en el poder adquisitivo de los hogares y en los presupuestos de nómina de las empresas.",
+      "source": "El País",
+      "url": "https://elpais.com/america-colombia/2026-12-10/los-empresarios-proponen-un-aumento-del-salario-minimo-del-677-y-los-sindicatos-un-16.html"
+    },
+    {
+      "id": 7,
+      "title": "Un acelerador de partículas prueba un nuevo material superconductor",
+      "category": "Ciencia",
+      "region": "Estados Unidos",
+      "text": "Jefferson Lab informó que un módulo con componentes recubiertos de una aleación de niobio y estaño aceleró electrones hasta siete coma uno millones de electronvoltios a cuatro coma tres kelvin. El avance podría reducir exigencias de refrigeración en futuros aceleradores, con aplicaciones potenciales en investigación y producción de isótopos médicos.",
+      "source": "Jefferson Lab / Newswise",
+      "url": "https://www.newswise.com/doescience/raising-the-operating-temperature-without-sacrificing-performance-new-particle-accelerator-material-proves-its-mettle-in-testing/?article_id=860168"
+    }
+  ]
+}
