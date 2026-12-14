@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "label": "Lunes, 14 de diciembre de 2026",
+  "eyebrow": "Edición del lunes",
+  "headline": "Comercio global y seguridad digital en la agenda del G20",
+  "intro": "Buenos días.\nHoy es lunes, catorce de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos la agenda comercial del G veinte, la apertura prevista de Vietnam a productos estadounidenses y la cooperación en seguridad digital que propone Australia.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nLa agenda comercial del G veinte y el acuerdo previsto con Vietnam muestran cómo los aranceles pueden modificar las condiciones de acceso a mercados. Una menor incertidumbre comercial podría facilitar decisiones de inversión y abastecimiento; la cooperación digital, por su parte, busca reducir riesgos operativos. Para Colombia, estos canales pueden influir en los costos de importación y la competitividad empresarial. No hay evidencia de efectos específicos en Meta y la Orinoquía.\nTres señales para vigilar durante la jornada: primera, los comunicados sobre la tregua comercial entre Estados Unidos y China; segunda, la firma y los términos del acuerdo con Vietnam; tercera, los anuncios concretos de cooperación en ciberseguridad.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas un excelente inicio de semana.",
+  "stories": [
+    {
+      "id": "2026-12-14-1",
+      "title": "El G20 pone el foco en la tregua comercial entre Estados Unidos y China",
+      "category": "Economía",
+      "region": "Global",
+      "text": "Los líderes del G veinte se reúnen este lunes en Florida. Reuters informa que Washington y Pekín tienen previsto discutir la extensión de su tregua comercial, que vence el diez de enero. Una prórroga podría reducir la incertidumbre para importadores y cadenas de suministro, pero todavía no hay acuerdo confirmado.",
+      "source": "Reuters, vía MarketScreener UK · Sun, 13 Dec 2026 06:01:00 -0500",
+      "url": "https://uk.marketscreener.com/news/what-to-expect-from-this-week-s-g20-summit-ce7850d9da8aff27"
+    },
+    {
+      "id": "2026-12-14-2",
+      "title": "Vietnam eliminaría aranceles a productos industriales estadounidenses, según negociador de Estados Unidos",
+      "category": "Comercio",
+      "region": "Asia y Estados Unidos",
+      "text": "El representante comercial estadounidense Jamieson Greer anunció que Vietnam eliminaría los aranceles a los bienes industriales de Estados Unidos y a casi todos sus productos agrícolas bajo un acuerdo cuya firma se espera hoy. La medida ampliaría el acceso de exportadores estadounidenses al mercado vietnamita. El arancel que aplicará Washington a los bienes vietnamitas todavía no fue precisado.",
+      "source": "Reuters, vía StreetInsider · Sun, 13 Dec 2026 10:57:00 -0500",
+      "url": "https://new.streetinsider.com/Reuters/Vietnam%2Bto%2Bcut%2Btariffs%2Bon%2BUS%2Bindustrial%2Bgoods%2Bto%2Bzero%2C%2BUS%2Btrade%2Bchief%2Bsays/27468788.html"
+    },
+    {
+      "id": "2026-12-14-3",
+      "title": "Australia pide mantener el control humano de la inteligencia artificial ante una ola de ciberataques",
+      "category": "Tecnología",
+      "region": "Australia",
+      "text": "El primer ministro australiano Anthony Albanese propuso estrechar la cooperación entre empresas de inteligencia artificial y organismos de ciberseguridad tras reunirse con directivos tecnológicos. Los ataques recientes han afectado empresas australianas, pero no está demostrada su atribución a modelos concretos de inteligencia artificial. Para las empresas colombianas, el caso ilustra la importancia de invertir en continuidad operativa y protección de datos.",
+      "source": "Reuters, vía MarketScreener UK · Sun, 13 Dec 2026 18:27:00 -0500",
+      "url": "https://uk.marketscreener.com/news/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-ce7850d9da8fff27"
+    }
+  ]
+}
