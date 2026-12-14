@@ -1,31 +1,22 @@
 Buenos días.
-Hoy es viernes, once de diciembre de dos mil veintiséis.
+Hoy es lunes, catorce de diciembre de dos mil veintiséis.
 Comienza una nueva jornada y el mundo sigue moviéndose.
 Mientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.
 Hoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.
-Hoy revisaremos la inflación estadounidense, la presión sobre las acciones tecnológicas y las propuestas salariales en Colombia.
+Revisaremos la agenda comercial del G veinte, la apertura prevista de Vietnam a productos estadounidenses y la cooperación en seguridad digital que propone Australia.
 Esto es QUANT News, tu informe de inteligencia para comenzar el día.
 Estas son las noticias que vale la pena conocer.
 
-Noticia 1 de 7. La inflación estadounidense alcanza el 3,7 % anual.
-Los precios al consumidor disminuyeron cero coma uno por ciento en noviembre frente a octubre, pero aumentaron tres coma siete por ciento en doce meses. La gasolina cayó ocho coma seis por ciento en el mes. La inflación anual sigue siendo relevante para las decisiones de tasas y el costo de financiación internacional.
+Noticia 1 de 3. El G20 pone el foco en la tregua comercial entre Estados Unidos y China
+Los líderes del G veinte se reúnen este lunes en Florida. Reuters informa que Washington y Pekín tienen previsto discutir la extensión de su tregua comercial, que vence el diez de enero. Una prórroga podría reducir la incertidumbre para importadores y cadenas de suministro, pero todavía no hay acuerdo confirmado.
 
-Noticia 2 de 7. Wall Street cae cerca del 3 % durante la sesión.
-Reuters informó que los principales índices caían cerca del tres por ciento durante la tarde del jueves, mientras Nscale suspendía trabajos en un centro de datos de Virginia Occidental mientras buscaba financiación. No es un dato de cierre. La dificultad para financiar infraestructura de inteligencia artificial puede afectar a proveedores y valoraciones tecnológicas.
+Noticia 2 de 3. Vietnam eliminaría aranceles a productos industriales estadounidenses, según negociador de Estados Unidos
+El representante comercial estadounidense Jamieson Greer anunció que Vietnam eliminaría los aranceles a los bienes industriales de Estados Unidos y a casi todos sus productos agrícolas bajo un acuerdo cuya firma se espera hoy. La medida ampliaría el acceso de exportadores estadounidenses al mercado vietnamita. El arancel que aplicará Washington a los bienes vietnamitas todavía no fue precisado.
 
-Noticia 3 de 7. Aumentan las solicitudes de subsidio por desempleo en Estados Unidos.
-Las solicitudes iniciales aumentaron en doce mil hasta ciento noventa y tres mil en la semana terminada el cinco de diciembre. El dato ayuda a evaluar la fortaleza del empleo y las perspectivas de política monetaria, sin demostrar por sí solo una recesión.
+Noticia 3 de 3. Australia pide mantener el control humano de la inteligencia artificial ante una ola de ciberataques
+El primer ministro australiano Anthony Albanese propuso estrechar la cooperación entre empresas de inteligencia artificial y organismos de ciberseguridad tras reunirse con directivos tecnológicos. Los ataques recientes han afectado empresas australianas, pero no está demostrada su atribución a modelos concretos de inteligencia artificial. Para las empresas colombianas, el caso ilustra la importancia de invertir en continuidad operativa y protección de datos.
 
-Noticia 4 de 7. Broadcom informa un fuerte crecimiento de sus ingresos.
-Broadcom informó ingresos trimestrales de treinta y cinco mil cuatrocientos millones de dólares, un aumento interanual del noventa y siete por ciento. El crecimiento muestra demanda de infraestructura tecnológica, aunque no garantiza que todos los proyectos de inteligencia artificial sean rentables.
-
-Noticia 5 de 7. Vanke busca ampliar nuevamente el plazo de una deuda.
-Reuters informó, citando fuentes, que la inmobiliaria Vanke busca extender por tres años una obligación con vencimiento el veintiocho de diciembre, con un pago inicial del cinco por ciento. La propuesta no equivale a un acuerdo aprobado. Las dificultades inmobiliarias pueden limitar la demanda china de materias primas.
-
-Noticia 6 de 7. Empresarios y sindicatos presentan propuestas salariales en Colombia.
-Los gremios empresariales propusieron un incremento del seis coma setenta y siete por ciento y los sindicatos solicitaron el dieciséis por ciento. Son propuestas, no un salario aprobado. El resultado influirá en el poder adquisitivo de los hogares y en los presupuestos de nómina de las empresas.
-
-Noticia 7 de 7. Un acelerador de partículas prueba un nuevo material superconductor.
-Jefferson Lab informó que un módulo con componentes recubiertos de una aleación de niobio y estaño aceleró electrones hasta siete coma uno millones de electronvoltios a cuatro coma tres kelvin. El avance podría reducir exigencias de refrigeración en futuros aceleradores, con aplicaciones potenciales en investigación y producción de isótopos médicos.
-
-El hilo conductor de hoy. La inflación estadounidense y las dificultades de financiación de centros de datos muestran por qué el costo del capital importa incluso cuando crecen los ingresos de proveedores tecnológicos. En Colombia, las condiciones financieras internacionales pueden afectar el crédito y el tipo de cambio, mientras la negociación salarial incide directamente en los presupuestos laborales. En Meta y la Orinoquía, estos canales pueden influir en la inversión agroindustrial y los costos de contratación, sin que se hayan comprobado efectos regionales específicos. Tres señales para vigilar durante la jornada: primera, los rendimientos de los bonos estadounidenses a diez años; segunda, la evolución del Nasdaq; y tercera, los resultados de las reuniones de concertación salarial en Colombia. Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas un excelente viernes.
+El hilo conductor de hoy.
+La agenda comercial del G veinte y el acuerdo previsto con Vietnam muestran cómo los aranceles pueden modificar las condiciones de acceso a mercados. Una menor incertidumbre comercial podría facilitar decisiones de inversión y abastecimiento; la cooperación digital, por su parte, busca reducir riesgos operativos. Para Colombia, estos canales pueden influir en los costos de importación y la competitividad empresarial. No hay evidencia de efectos específicos en Meta y la Orinoquía.
+Tres señales para vigilar durante la jornada: primera, los comunicados sobre la tregua comercial entre Estados Unidos y China; segunda, la firma y los términos del acuerdo con Vietnam; tercera, los anuncios concretos de cooperación en ciberseguridad.
+Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas un excelente inicio de semana.
