@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-12-11",
+  "latest": "2026-12-14",
   "editions": [
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "label": "Lunes, 14 de diciembre de 2026",
+      "headline": "Comercio global y seguridad digital en la agenda del G20",
+      "stories": 3
+    },
     {
       "id": "2026-12-11",
       "date": "2026-12-11",
