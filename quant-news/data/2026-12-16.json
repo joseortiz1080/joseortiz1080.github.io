@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "label": "Miércoles, 16 de diciembre de 2026",
+  "eyebrow": "Edición del miércoles",
+  "headline": "Inflación, Wall Street y financiación internacional",
+  "intro": "Buenos días.\nHoy es miércoles, dieciséis de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nHoy revisaremos los precios al productor en Estados Unidos, las pérdidas de Wall Street pese al avance de Oracle y el nuevo desembolso autorizado para Argentina.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nLa inflación estadounidense, la valoración de las empresas tecnológicas y el financiamiento soberano muestran distintas dimensiones del costo del capital. Si las tasas internacionales permanecen elevadas, Colombia podría enfrentar condiciones de financiación externa más exigentes; una caída persistente del petróleo también podría afectar los ingresos de exportación y las inversiones en Meta y la Orinoquía. No se han comprobado efectos regionales específicos.\nTres señales para vigilar: primera, los rendimientos de los bonos del Tesoro estadounidense; segunda, la evolución del petróleo Brent; tercera, el dólar frente al peso colombiano.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Precios al productor de Estados Unidos: noviembre de 2026",
+      "category": "Macroeconomía",
+      "region": "Estados Unidos",
+      "text": "Los precios al productor bajaron cero coma uno por ciento mensual en noviembre, pero aumentaron cinco coma siete por ciento anual. Los bienes se abarataron uno coma cuatro por ciento mensual, mientras los servicios subieron cero coma cinco por ciento. La persistencia de las presiones en servicios podría limitar el margen de la Reserva Federal para flexibilizar su política monetaria y mantener elevado el costo de financiación internacional.",
+      "source": "Bureau of Labor Statistics",
+      "url": "https://www.dol.gov/newsroom/economicdata/ppi_12152026.pdf"
+    },
+    {
+      "id": 2,
+      "title": "Oracle sube, pero Wall Street cierra a la baja por el peso del sector energético",
+      "category": "Mercados y tecnología",
+      "region": "Estados Unidos",
+      "text": "El Dow Jones perdió uno coma sesenta y dos por ciento, el S y P quinientos uno coma treinta por ciento y el Nasdaq cero coma ochenta y siete por ciento el martes. Oracle avanzó nueve coma nueve por ciento tras anunciar nuevos contratos con Google y Meta por cuarenta y dos mil millones de dólares, mientras el sector energético retrocedió. El contraste muestra que una mejora empresarial individual no garantiza una recuperación general del mercado; la financiación y la rentabilidad de la infraestructura de inteligencia artificial siguen siendo variables relevantes.",
+      "source": "Reuters, vía MarketScreener",
+      "url": "https://www.marketscreener.com/news/oracle-jumps-but-us-stocks-decline-as-oil-weighs-ce7850dfda8cf626"
+    },
+    {
+      "id": 3,
+      "title": "El FMI autoriza novecientos millones de dólares para Argentina",
+      "category": "Finanzas internacionales",
+      "region": "América Latina",
+      "text": "El Fondo Monetario Internacional completó la tercera revisión del programa argentino y autorizó aproximadamente novecientos millones de dólares, llevando el financiamiento acumulado a unos dieciséis mil setecientos millones. El organismo concedió una dispensa por el incumplimiento de una meta fiscal, aunque Argentina superó su objetivo de reservas internacionales. El desembolso aporta liquidez, pero no elimina la necesidad de recuperar acceso sostenible a los mercados de deuda.",
+      "source": "Reuters, vía MarketScreener",
+      "url": "https://ca.marketscreener.com/news/imf-clears-900-million-for-argentina-ce7850dfdd81fe26"
+    }
+  ]
+}
