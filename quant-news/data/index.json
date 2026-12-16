@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-12-14",
+  "latest": "2026-12-16",
   "editions": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "label": "Miércoles, 16 de diciembre de 2026",
+      "headline": "Inflación, Wall Street y financiación internacional",
+      "stories": 3
+    },
     {
       "id": "2026-12-14",
       "date": "2026-12-14",
