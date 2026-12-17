@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "label": "Jueves, 17 de diciembre de 2026",
+  "eyebrow": "Edición del jueves",
+  "headline": "Comercio colombiano, recuperación tecnológica y petróleo",
+  "intro": "Buenos días.\nHoy es jueves, diecisiete de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos el acuerdo comercial entre Colombia y Estados Unidos, la recuperación tecnológica de Wall Street y el repunte del petróleo.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nEl acceso a mercados, la demanda internacional y los precios energéticos condicionan los ingresos empresariales. Colombia podría beneficiarse de mejores condiciones comerciales y de un petróleo más caro, mientras la desaceleración europea puede limitar la demanda externa. En Meta y la Orinoquía, los canales relevantes son la actividad petrolera y la competencia agropecuaria, sin impactos locales confirmados.\nTres señales para vigilar: primera, los términos oficiales y la implementación del acuerdo comercial; segunda, la decisión del Banco Central Europeo; tercera, la evolución del Brent.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.",
+  "stories": [
+    {
+      "id": "2026-12-17-1",
+      "title": "Colombia y Estados Unidos concluyen negociaciones comerciales",
+      "category": "Comercio",
+      "region": "Colombia",
+      "text": "Ambos países anunciaron el cierre de negociaciones de un acuerdo que ampliaría el acceso preferencial para flores y confecciones colombianas y facilitaría las importaciones agrícolas estadounidenses. Los exportadores podrían ganar competitividad, mientras los productores locales enfrentarían mayor competencia; los efectos dependen de la implementación.",
+      "source": "Reuters vía MarketScreener · 16 de diciembre, 6:24 p. m. (Colombia)",
+      "url": "https://uk.marketscreener.com/news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-ce7850dcdc80f725"
+    },
+    {
+      "id": "2026-12-17-2",
+      "title": "Wall Street recupera terreno con los semiconductores",
+      "category": "Mercados",
+      "region": "Estados Unidos",
+      "text": "El sector tecnológico del S y P quinientos avanzó dos coma cinco por ciento el miércoles. Micron ganó siete coma nueve por ciento tras un acuerdo con Apple por ocho mil quinientos millones de dólares para fabricar memorias en Estados Unidos. El repunte mejora el ánimo inversor, pero no elimina los riesgos de financiación tecnológica.",
+      "source": "Reuters vía MarketScreener · 16 de diciembre, 2:56 p. m. (Colombia)",
+      "url": "https://www.marketscreener.com/news/us-stocks-jump-powered-by-tech-shares-ce7850dcdd8ff421"
+    },
+    {
+      "id": "2026-12-17-3",
+      "title": "La actividad empresarial de la eurozona pierde impulso",
+      "category": "Macroeconomía",
+      "region": "Europa",
+      "text": "El índice compuesto preliminar de gestores de compras de la eurozona descendió de cincuenta y uno coma nueve a cincuenta y uno coma tres en diciembre, su menor nivel en seis meses. Sigue indicando expansión, aunque más lenta. Una demanda europea menos dinámica podría moderar las oportunidades de exportación.",
+      "source": "Reuters vía MarketScreener · 16 de diciembre, 4:07 a. m. (Colombia)",
+      "url": "https://www.marketscreener.com/news/euro-zone-growth-slows-to-six-month-low-in-december-but-new-orders-confidence-improve-pmi-shows-ce7850dfde8ef021"
+    },
+    {
+      "id": "2026-12-17-4",
+      "title": "El petróleo rebota ante riesgos de suministro",
+      "category": "Energía",
+      "region": "Global",
+      "text": "El Brent cerró en ochenta y seis dólares con dieciocho centavos por barril, con un avance del tres coma sesenta y dos por ciento. El descenso de inventarios estadounidenses y los riesgos de transporte en Oriente Medio apoyaron los precios. Si el repunte persiste, podría favorecer los ingresos petroleros colombianos, aunque no garantiza mayor inversión regional.",
+      "source": "Reuters vía MarketScreener · 15 de diciembre, 9:00 p. m.; actualización 16 de diciembre, 3:16 p. m. (Colombia)",
+      "url": "https://uk.marketscreener.com/news/oil-prices-edge-higher-on-us-inventory-draw-ce7850dfdc8dfe21"
+    }
+  ]
+}
