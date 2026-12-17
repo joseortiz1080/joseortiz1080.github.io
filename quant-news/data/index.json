@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-12-16",
+  "latest": "2026-12-17",
   "editions": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "label": "Jueves, 17 de diciembre de 2026",
+      "headline": "Comercio colombiano, recuperación tecnológica y petróleo",
+      "stories": 4
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",
