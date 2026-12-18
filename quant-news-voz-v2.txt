@@ -1,25 +1,25 @@
 Buenos días.
-Hoy es jueves, diecisiete de diciembre de dos mil veintiséis.
+Hoy es viernes, dieciocho de diciembre de dos mil veintiséis.
 Comienza una nueva jornada y el mundo sigue moviéndose.
 Mientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.
 Hoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.
-Revisaremos el acuerdo comercial entre Colombia y Estados Unidos, la recuperación tecnológica de Wall Street y el repunte del petróleo.
+Revisaremos el repunte tecnológico de Wall Street, las decisiones monetarias europeas y las expectativas sobre las tasas en Colombia.
 Esto es QUANT News, tu informe de inteligencia para comenzar el día.
 Estas son las noticias que vale la pena conocer.
 
-Noticia 1 de 4. Colombia y Estados Unidos concluyen negociaciones comerciales
-Ambos países anunciaron el cierre de negociaciones de un acuerdo que ampliaría el acceso preferencial para flores y confecciones colombianas y facilitaría las importaciones agrícolas estadounidenses. Los exportadores podrían ganar competitividad, mientras los productores locales enfrentarían mayor competencia; los efectos dependen de la implementación.
+Noticia 1 de 4. Colombia: analistas divididos ante la decisión de tasas
+Diecisiete de veintisiete analistas consultados por Reuters esperan que el Banco de la República mantenga hoy su tasa en doce coma veinticinco por ciento; los otros diez anticipan un aumento de veinticinco puntos básicos. La inflación anual de noviembre fue del seis coma sesenta y dos por ciento. La decisión condicionará el costo del crédito, pero todavía no se conoce su resultado.
 
-Noticia 2 de 4. Wall Street recupera terreno con los semiconductores
-El sector tecnológico del S y P quinientos avanzó dos coma cinco por ciento el miércoles. Micron ganó siete coma nueve por ciento tras un acuerdo con Apple por ocho mil quinientos millones de dólares para fabricar memorias en Estados Unidos. El repunte mejora el ánimo inversor, pero no elimina los riesgos de financiación tecnológica.
+Noticia 2 de 4. El Banco Central Europeo eleva sus tasas
+El Banco Central Europeo anunció un aumento de veinticinco puntos básicos, que llevará la tasa de depósito al dos coma setenta y cinco por ciento desde el veintitrés de diciembre. Proyecta una inflación media del tres coma uno por ciento para dos mil veintisiete. El encarecimiento de la financiación busca contener la transmisión de los costos energéticos a otros precios.
 
-Noticia 3 de 4. La actividad empresarial de la eurozona pierde impulso
-El índice compuesto preliminar de gestores de compras de la eurozona descendió de cincuenta y uno coma nueve a cincuenta y uno coma tres en diciembre, su menor nivel en seis meses. Sigue indicando expansión, aunque más lenta. Una demanda europea menos dinámica podría moderar las oportunidades de exportación.
+Noticia 3 de 4. El Banco de Inglaterra mantiene su tasa en cuatro por ciento
+El comité monetario británico decidió mantener su tasa en cuatro por ciento por cinco votos contra cuatro. Los cuatro disidentes preferían elevarla un cuarto de punto. La divergencia frente al banco central europeo puede influir en las expectativas de rendimiento y en los tipos de cambio.
 
-Noticia 4 de 4. El petróleo rebota ante riesgos de suministro
-El Brent cerró en ochenta y seis dólares con dieciocho centavos por barril, con un avance del tres coma sesenta y dos por ciento. El descenso de inventarios estadounidenses y los riesgos de transporte en Oriente Medio apoyaron los precios. Si el repunte persiste, podría favorecer los ingresos petroleros colombianos, aunque no garantiza mayor inversión regional.
+Noticia 4 de 4. El Nasdaq repunta más de cuatro por ciento
+El Nasdaq avanzó cuatro coma catorce por ciento el jueves, el S y P quinientos tres coma diecinueve por ciento y el Dow Jones dos coma veintiuno por ciento. Las acciones tecnológicas lideraron la recuperación ante expectativas de mayores exportaciones de chips a China, sin que ello confirme una autorización definitiva. El repunte mejora el apetito por riesgo, aunque persiste la incertidumbre regulatoria.
 
 El hilo conductor de hoy.
-El acceso a mercados, la demanda internacional y los precios energéticos condicionan los ingresos empresariales. Colombia podría beneficiarse de mejores condiciones comerciales y de un petróleo más caro, mientras la desaceleración europea puede limitar la demanda externa. En Meta y la Orinoquía, los canales relevantes son la actividad petrolera y la competencia agropecuaria, sin impactos locales confirmados.
-Tres señales para vigilar: primera, los términos oficiales y la implementación del acuerdo comercial; segunda, la decisión del Banco Central Europeo; tercera, la evolución del Brent.
+Las decisiones monetarias europeas y la expectativa de tasas en Colombia muestran la tensión entre inflación y crecimiento. El repunte tecnológico estadounidense puede favorecer el apetito por riesgo, pero no garantiza menores costos de financiación. En Colombia, la tasa local y el tipo de cambio son canales relevantes para hogares y empresas; en Meta y la Orinoquía, especialmente para negocios que financian maquinaria e insumos, sin impactos regionales confirmados.
+Tres señales para vigilar: primera, la decisión del Banco de la República; segunda, los rendimientos de los bonos del Tesoro estadounidense; tercera, la evolución del Nasdaq y las acciones de semiconductores.
 Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.
