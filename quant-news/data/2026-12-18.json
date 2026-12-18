@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "label": "Viernes, 18 de diciembre de 2026",
+  "eyebrow": "Edición del viernes",
+  "headline": "Tasas en Colombia y Europa, y recuperación tecnológica",
+  "intro": "Buenos días.\nHoy es viernes, dieciocho de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos el repunte tecnológico de Wall Street, las decisiones monetarias europeas y las expectativas sobre las tasas en Colombia.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nLas decisiones monetarias europeas y la expectativa de tasas en Colombia muestran la tensión entre inflación y crecimiento. El repunte tecnológico estadounidense puede favorecer el apetito por riesgo, pero no garantiza menores costos de financiación. En Colombia, la tasa local y el tipo de cambio son canales relevantes para hogares y empresas; en Meta y la Orinoquía, especialmente para negocios que financian maquinaria e insumos, sin impactos regionales confirmados.\nTres señales para vigilar: primera, la decisión del Banco de la República; segunda, los rendimientos de los bonos del Tesoro estadounidense; tercera, la evolución del Nasdaq y las acciones de semiconductores.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.",
+  "stories": [
+    {
+      "id": "2026-12-18-1",
+      "title": "Noticia 1 de 4. Colombia: analistas divididos ante la decisión de tasas",
+      "category": "Política monetaria",
+      "region": "Colombia",
+      "text": "Diecisiete de veintisiete analistas consultados por Reuters esperan que el Banco de la República mantenga hoy su tasa en doce coma veinticinco por ciento; los otros diez anticipan un aumento de veinticinco puntos básicos. La inflación anual de noviembre fue del seis coma sesenta y dos por ciento. La decisión condicionará el costo del crédito, pero todavía no se conoce su resultado.",
+      "source": "Reuters vía MarketScreener · Fri, 18 Dec 2026 00:11:00 -0500",
+      "url": "https://uk.marketscreener.com/news/colombia-central-bank-seen-torn-between-rate-hold-or-hike-at-final-meeting-of-year-ce7850ddde88f52d"
+    },
+    {
+      "id": "2026-12-18-2",
+      "title": "Noticia 2 de 4. El Banco Central Europeo eleva sus tasas",
+      "category": "Política monetaria",
+      "region": "Europa",
+      "text": "El Banco Central Europeo anunció un aumento de veinticinco puntos básicos, que llevará la tasa de depósito al dos coma setenta y cinco por ciento desde el veintitrés de diciembre. Proyecta una inflación media del tres coma uno por ciento para dos mil veintisiete. El encarecimiento de la financiación busca contener la transmisión de los costos energéticos a otros precios.",
+      "source": "Banco Central Europeo · Thu, 17 Dec 2026 08:15:00 -0500",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+    },
+    {
+      "id": "2026-12-18-3",
+      "title": "Noticia 3 de 4. El Banco de Inglaterra mantiene su tasa en cuatro por ciento",
+      "category": "Política monetaria",
+      "region": "Reino Unido",
+      "text": "El comité monetario británico decidió mantener su tasa en cuatro por ciento por cinco votos contra cuatro. Los cuatro disidentes preferían elevarla un cuarto de punto. La divergencia frente al banco central europeo puede influir en las expectativas de rendimiento y en los tipos de cambio.",
+      "source": "Banco de Inglaterra · Thu, 17 Dec 2026 07:00:00 -0500",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "id": "2026-12-18-4",
+      "title": "Noticia 4 de 4. El Nasdaq repunta más de cuatro por ciento",
+      "category": "Mercados e IA",
+      "region": "Estados Unidos",
+      "text": "El Nasdaq avanzó cuatro coma catorce por ciento el jueves, el S y P quinientos tres coma diecinueve por ciento y el Dow Jones dos coma veintiuno por ciento. Las acciones tecnológicas lideraron la recuperación ante expectativas de mayores exportaciones de chips a China, sin que ello confirme una autorización definitiva. El repunte mejora el apetito por riesgo, aunque persiste la incertidumbre regulatoria.",
+      "source": "Reuters vía MarketScreener · Thu, 17 Dec 2026 17:29:00 -0500",
+      "url": "https://ca.marketscreener.com/news/nasdaq-rises-4-as-ai-linked-shares-rally-euro-up-after-ecb-hike-ce7850dddc8cff23"
+    }
+  ]
+}
