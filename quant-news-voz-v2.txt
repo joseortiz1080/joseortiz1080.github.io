@@ -1,25 +1,22 @@
 Buenos días.
-Hoy es viernes, dieciocho de diciembre de dos mil veintiséis.
+Hoy es lunes, veintiuno de diciembre de dos mil veintiséis.
 Comienza una nueva jornada y el mundo sigue moviéndose.
 Mientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.
 Hoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.
-Revisaremos el repunte tecnológico de Wall Street, las decisiones monetarias europeas y las expectativas sobre las tasas en Colombia.
+Revisaremos la recuperación bursátil asiática, el riesgo petrolero y la reforma fiscal colombiana.
 Esto es QUANT News, tu informe de inteligencia para comenzar el día.
 Estas son las noticias que vale la pena conocer.
 
-Noticia 1 de 4. Colombia: analistas divididos ante la decisión de tasas
-Diecisiete de veintisiete analistas consultados por Reuters esperan que el Banco de la República mantenga hoy su tasa en doce coma veinticinco por ciento; los otros diez anticipan un aumento de veinticinco puntos básicos. La inflación anual de noviembre fue del seis coma sesenta y dos por ciento. La decisión condicionará el costo del crédito, pero todavía no se conoce su resultado.
+Noticia 1 de 3. Asia avanza mientras persisten riesgos de inflación y tecnología
+Las bolsas asiáticas iniciaron la semana al alza tras la recuperación estadounidense, según Reuters. La atención se concentra en la inflación de Estados Unidos y en posibles restricciones adicionales a las exportaciones tecnológicas hacia China. Una política monetaria más restrictiva podría encarecer el capital y limitar las valoraciones empresariales.
 
-Noticia 2 de 4. El Banco Central Europeo eleva sus tasas
-El Banco Central Europeo anunció un aumento de veinticinco puntos básicos, que llevará la tasa de depósito al dos coma setenta y cinco por ciento desde el veintitrés de diciembre. Proyecta una inflación media del tres coma uno por ciento para dos mil veintisiete. El encarecimiento de la financiación busca contener la transmisión de los costos energéticos a otros precios.
+Noticia 2 de 3. El petróleo sube ante incertidumbre sobre el suministro
+Reuters informó que el Brent alcanzó noventa dólares con cincuenta y tres centavos por barril a las once y treinta de la noche del domingo, hora colombiana, ante riesgos para el transporte energético. Una subida sostenida podría favorecer los ingresos de exportación colombianos, aunque también presionar los costos de transporte y producción.
 
-Noticia 3 de 4. El Banco de Inglaterra mantiene su tasa en cuatro por ciento
-El comité monetario británico decidió mantener su tasa en cuatro por ciento por cinco votos contra cuatro. Los cuatro disidentes preferían elevarla un cuarto de punto. La divergencia frente al banco central europeo puede influir en las expectativas de rendimiento y en los tipos de cambio.
-
-Noticia 4 de 4. El Nasdaq repunta más de cuatro por ciento
-El Nasdaq avanzó cuatro coma catorce por ciento el jueves, el S y P quinientos tres coma diecinueve por ciento y el Dow Jones dos coma veintiuno por ciento. Las acciones tecnológicas lideraron la recuperación ante expectativas de mayores exportaciones de chips a China, sin que ello confirme una autorización definitiva. El repunte mejora el apetito por riesgo, aunque persiste la incertidumbre regulatoria.
+Noticia 3 de 3. El Congreso colombiano aprueba una reforma fiscal reducida
+Reuters informó que el Congreso aprobó una reforma cuyo efecto estimado combina mayores ingresos y recortes de gasto por unos cincuenta billones de pesos, equivalentes al dos coma tres por ciento del producto interno bruto de dos mil veintisiete. Las versiones de ambas cámaras aún deben conciliarse. Su implementación podría modificar las necesidades de financiación pública y las expectativas de riesgo soberano.
 
 El hilo conductor de hoy.
-Las decisiones monetarias europeas y la expectativa de tasas en Colombia muestran la tensión entre inflación y crecimiento. El repunte tecnológico estadounidense puede favorecer el apetito por riesgo, pero no garantiza menores costos de financiación. En Colombia, la tasa local y el tipo de cambio son canales relevantes para hogares y empresas; en Meta y la Orinoquía, especialmente para negocios que financian maquinaria e insumos, sin impactos regionales confirmados.
-Tres señales para vigilar: primera, la decisión del Banco de la República; segunda, los rendimientos de los bonos del Tesoro estadounidense; tercera, la evolución del Nasdaq y las acciones de semiconductores.
+La incertidumbre energética puede trasladarse a los precios internacionales, mientras las expectativas de inflación estadounidense condicionan el costo del capital. En Colombia, la reforma fiscal añade un factor propio de riesgo soberano. En Meta y la Orinoquía, los canales potenciales son los ingresos petroleros y los costos logísticos, sin que se haya confirmado un efecto regional concreto.
+Tres señales para vigilar: primera, el precio del Brent; segunda, los rendimientos de los bonos del Tesoro estadounidense; tercera, la conciliación de la reforma fiscal colombiana.
 Hasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.
