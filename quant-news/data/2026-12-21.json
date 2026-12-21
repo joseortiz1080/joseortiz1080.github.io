@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "label": "Lunes, 21 de diciembre de 2026",
+  "eyebrow": "Edición del lunes",
+  "headline": "Mercados asiáticos, petróleo y reforma fiscal colombiana",
+  "intro": "Buenos días.\nHoy es lunes, veintiuno de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos la recuperación bursátil asiática, el riesgo petrolero y la reforma fiscal colombiana.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nLa incertidumbre energética puede trasladarse a los precios internacionales, mientras las expectativas de inflación estadounidense condicionan el costo del capital. En Colombia, la reforma fiscal añade un factor propio de riesgo soberano. En Meta y la Orinoquía, los canales potenciales son los ingresos petroleros y los costos logísticos, sin que se haya confirmado un efecto regional concreto.\nTres señales para vigilar: primera, el precio del Brent; segunda, los rendimientos de los bonos del Tesoro estadounidense; tercera, la conciliación de la reforma fiscal colombiana.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Asia avanza mientras persisten riesgos de inflación y tecnología",
+      "category": "Mercados",
+      "region": "Asia y Estados Unidos",
+      "text": "Las bolsas asiáticas iniciaron la semana al alza tras la recuperación estadounidense, según Reuters. La atención se concentra en la inflación de Estados Unidos y en posibles restricciones adicionales a las exportaciones tecnológicas hacia China. Una política monetaria más restrictiva podría encarecer el capital y limitar las valoraciones empresariales.",
+      "source": "Reuters, vía Investing.com · Publicación: Sun, 20 Dec 2026 19:51:00 -0500",
+      "url": "https://au.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-4845995"
+    },
+    {
+      "id": 2,
+      "title": "El petróleo sube ante incertidumbre sobre el suministro",
+      "category": "Energía",
+      "region": "Global",
+      "text": "Reuters informó que el Brent alcanzó noventa dólares con cincuenta y tres centavos por barril a las once y treinta de la noche del domingo, hora colombiana, ante riesgos para el transporte energético. Una subida sostenida podría favorecer los ingresos de exportación colombianos, aunque también presionar los costos de transporte y producción.",
+      "source": "Reuters, vía MarketScreener · Publicación: Sun, 20 Dec 2026 23:49:00 -0500",
+      "url": "https://in.marketscreener.com/news/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty-ce7850d2de81f422"
+    },
+    {
+      "id": 3,
+      "title": "El Congreso colombiano aprueba una reforma fiscal reducida",
+      "category": "Macroeconomía",
+      "region": "Colombia",
+      "text": "Reuters informó que el Congreso aprobó una reforma cuyo efecto estimado combina mayores ingresos y recortes de gasto por unos cincuenta billones de pesos, equivalentes al dos coma tres por ciento del producto interno bruto de dos mil veintisiete. Las versiones de ambas cámaras aún deben conciliarse. Su implementación podría modificar las necesidades de financiación pública y las expectativas de riesgo soberano.",
+      "source": "Reuters, vía MarketScreener · Publicación: Sat, 19 Dec 2026 08:43:00 -0500",
+      "url": "https://uk.marketscreener.com/news/colombia-s-congress-passes-watered-down-tax-reform-law-ce7850d2dc81ff26"
+    }
+  ]
+}
