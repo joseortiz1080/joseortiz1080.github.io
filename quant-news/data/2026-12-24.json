@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "label": "Jueves, 24 de diciembre de 2026",
+  "eyebrow": "Edición del jueves",
+  "headline": "Tregua comercial, inflación estadounidense y retroceso petrolero",
+  "intro": "Buenos días.\nHoy es jueves, veinticuatro de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos la tregua comercial entre Estados Unidos y China, la persistencia de la inflación estadounidense y el retroceso del petróleo.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nLa tregua comercial reduce un riesgo inmediato para las cadenas de suministro, mientras la inflación estadounidense mantiene la presión sobre el costo del capital. El retroceso petrolero añade una señal para Colombia por su exposición exportadora. En Meta y la Orinoquía, los canales potenciales son los ingresos del sector energético y los costos logísticos, sin efectos locales confirmados.\nTres señales para vigilar: primera, la cotización del Brent; segunda, los rendimientos de los bonos del Tesoro estadounidense; tercera, el tipo de cambio del dólar frente al peso colombiano, cuando haya negociación.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una feliz Nochebuena.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Estados Unidos y China prolongan su tregua comercial seis meses",
+      "category": "Comercio global",
+      "region": "Global",
+      "text": "La administración estadounidense anunció una extensión de la tregua arancelaria hasta el diez de julio de dos mil veintisiete. Persisten las diferencias sobre las restricciones a los chips avanzados. La prórroga reduce el riesgo inmediato de mayores aranceles, aunque no elimina la incertidumbre para las cadenas de suministro tecnológico.",
+      "source": "Reuters, vía StreetInsider",
+      "url": "https://www.streetinsider.com/Reuters/US%2C%2BChina%2Bagree%2Bto%2Bextend%2Btrade%2Btruce%2Bfor%2Bsix%2Bmonths%2Bdespite%2Bchip%2Btensions/27513039.html"
+    },
+    {
+      "id": 2,
+      "title": "La inflación estadounidense supera ligeramente las expectativas",
+      "category": "Macroeconomía",
+      "region": "Estados Unidos",
+      "text": "El índice de precios del consumo personal aumentó tres coma ocho por ciento anual en noviembre, frente al tres coma siete esperado por los economistas consultados por Reuters. La inflación subyacente fue de tres coma cuatro por ciento y el crecimiento del tercer trimestre se confirmó en cuatro coma tres por ciento a tasa anualizada. Estos datos pueden sostener las expectativas de tasas elevadas y encarecer la financiación internacional.",
+      "source": "Reuters, vía Investing.com",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-pare-gains-after-economic-data-5102389"
+    },
+    {
+      "id": 3,
+      "title": "Wall Street recupera terreno con el impulso de los semiconductores",
+      "category": "Mercados",
+      "region": "Estados Unidos",
+      "text": "El Nasdaq avanzó uno coma catorce por ciento, el S y P quinientos cero coma ochenta y dos por ciento y el Dow Jones cero coma sesenta y cinco por ciento el miércoles. Nvidia ganó cuatro coma cuatro por ciento. El rebote no elimina los riesgos de financiación de la infraestructura de inteligencia artificial ni la incertidumbre comercial.",
+      "source": "Reuters, vía MarketScreener",
+      "url": "https://ca.marketscreener.com/news/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution-ce7959dad18bf023"
+    },
+    {
+      "id": 4,
+      "title": "El petróleo retrocede más de tres por ciento",
+      "category": "Energía",
+      "region": "Global",
+      "text": "El Brent cerró en noventa dólares con sesenta y cinco centavos por barril, con una caída del tres coma cuarenta y seis por ciento. Reuters relacionó el descenso con menores temores de una escalada inmediata frente a Irán, el dólar fuerte y el aumento de inventarios estadounidenses. Si persiste, la caída puede reducir ingresos petroleros colombianos y aliviar algunos costos energéticos; su efecto regional depende también del tipo de cambio.",
+      "source": "Reuters, vía Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-drop-3-trump-174940553.html"
+    }
+  ]
+}
