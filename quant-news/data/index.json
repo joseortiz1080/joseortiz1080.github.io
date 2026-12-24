@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-12-21",
+  "latest": "2026-12-24",
   "editions": [
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "label": "Jueves, 24 de diciembre de 2026",
+      "headline": "Tregua comercial, inflación estadounidense y retroceso petrolero",
+      "stories": 4
+    },
     {
       "id": "2026-12-21",
       "date": "2026-12-21",
