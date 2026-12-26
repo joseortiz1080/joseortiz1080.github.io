@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "label": "Sábado, 26 de diciembre de 2026",
+  "eyebrow": "Edición del sábado",
+  "headline": "Estímulo fiscal chino y salario mínimo colombiano",
+  "intro": "Buenos días.\nHoy es sábado, veintiséis de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos los planes de estímulo fiscal de China y los cambios en el costo del empleo formal colombiano para el próximo año.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nChina busca fortalecer la demanda mediante el gasto público, mientras Colombia ajusta los ingresos laborales y los costos empresariales. Son mecanismos diferentes que pueden modificar las decisiones de inversión y consumo. En Meta y la Orinoquía, conviene seguir tanto la demanda internacional de materias primas como los presupuestos laborales de las empresas, sin anticipar efectos regionales no medidos.\nTres señales para vigilar: primera, los detalles presupuestarios del estímulo chino; segunda, el precio del Brent cuando se reanude la negociación; tercera, la aplicación de los nuevos valores salariales en Colombia.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas un excelente fin de semana.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "China planea aumentar el gasto público en 2027",
+      "category": "Macroeconomía",
+      "region": "China",
+      "text": "El Ministerio de Finanzas chino anunció que planea ampliar el gasto público en dos mil veintisiete, con medidas para estimular el consumo y la inversión privada. También prevé reforzar los recursos de los gobiernos locales. Si el estímulo se traduce en mayor demanda de materias primas, podría favorecer a exportadores como Colombia; todavía no se conoce la magnitud del aumento.",
+      "source": "Reuters — 24 de diciembre, 11:32 p. m., Colombia",
+      "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/"
+    },
+    {
+      "id": 2,
+      "title": "Colombia oficializa el aumento del salario mínimo para 2027",
+      "category": "Colombia",
+      "region": "Colombia",
+      "text": "El Decreto mil novecientos ochenta y cinco fija el salario mínimo mensual en un millón novecientos veintisiete mil setecientos cuarenta y seis pesos desde enero, un incremento del diez coma uno por ciento. Con el auxilio de transporte, quienes tengan derecho a ambos conceptos recibirán dos millones doscientos veintidós mil pesos. El ajuste eleva los ingresos nominales de los beneficiarios y exige actualizar los presupuestos de nómina; su efecto sobre el empleo y los precios deberá medirse.",
+      "source": "El Espectador — 24 de diciembre, 6:47 a. m., Colombia",
+      "url": "https://www.elespectador.com/economia/salario-minimo-2027-gobierno-publico-decreto-que-oficializa-el-aumento/?outputType=amp"
+    }
+  ]
+}
