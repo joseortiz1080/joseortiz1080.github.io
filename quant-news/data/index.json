@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-12-24",
+  "latest": "2026-12-26",
   "editions": [
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "label": "Sábado, 26 de diciembre de 2026",
+      "headline": "Estímulo fiscal chino y salario mínimo colombiano",
+      "stories": 2
+    },
     {
       "id": "2026-12-24",
       "date": "2026-12-24",
