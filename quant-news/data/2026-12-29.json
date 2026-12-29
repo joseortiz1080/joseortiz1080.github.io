@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "label": "Martes, 29 de diciembre de 2026",
+  "eyebrow": "Edición del martes",
+  "headline": "Mercados asiáticos, petróleo y dólar colombiano",
+  "intro": "Buenos días.\nHoy es martes, veintinueve de diciembre de dos mil veintiséis.\nComienza una nueva jornada y el mundo sigue moviéndose.\nMientras despiertas, vamos a recorrer juntos las noticias que están marcando la economía, los mercados financieros y la tecnología.\nHoy conectaremos lo que ocurre en el mundo con las decisiones que pueden influir en nuestra economía y nuestras oportunidades.\nRevisaremos la recuperación bursátil asiática, los riesgos del suministro petrolero y el repunte del dólar en Colombia.\nEsto es QUANT News, tu informe de inteligencia para comenzar el día.\nEstas son las noticias que vale la pena conocer.",
+  "outro": "El hilo conductor de hoy.\nLos riesgos comerciales y energéticos pueden modificar las expectativas de inflación y financiación internacional. Colombia recibe estas señales a través del dólar, los flujos de capital y los ingresos petroleros. En Meta y la Orinoquía, la combinación de petróleo y tipo de cambio puede afectar los presupuestos de inversión y los costos de insumos importados, sin que se hayan confirmado efectos regionales específicos.\nTres señales para vigilar: primera, el precio del Brent; segunda, la evolución del dólar frente al peso colombiano; tercera, los rendimientos de los bonos estadounidenses antes de las actas de la Reserva Federal.\nHasta aquí QUANT News. Información para comprender, analizar y anticipar. Que tengas una excelente jornada.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Las bolsas asiáticas recuperan terreno",
+      "category": "Mercados",
+      "region": "Asia",
+      "text": "En las primeras operaciones del martes, el Nikkei japonés avanzó cero coma ocho por ciento y las acciones surcoreanas subieron uno coma uno por ciento. Reuters informó que persistía la cautela por las restricciones estadounidenses a los chips avanzados destinados a China, mientras los inversionistas esperaban las actas de la Reserva Federal del miércoles. El repunte no elimina los riesgos comerciales ni los asociados al costo del capital.",
+      "source": "Reuters vía Investing.com Australia — 28 de diciembre, 7:48 p. m., Colombia",
+      "url": "https://au.investing.com/news/stock-market-news/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief-4855205"
+    },
+    {
+      "id": 2,
+      "title": "El petróleo sube ante riesgos de suministro en Ormuz",
+      "category": "Energía",
+      "region": "Global",
+      "text": "A las cuatro y un minuto de la mañana de Colombia, el Brent cotizaba a noventa dólares con noventa y cinco centavos, con un avance del cero coma nueve por ciento, y el WTI a ochenta y un dólares con siete centavos. Reuters relacionó el movimiento con incidentes contra buques comerciales y tensiones en el golfo Pérsico. Si los precios elevados persisten, pueden favorecer los ingresos exportadores colombianos, aunque también presionar los costos energéticos y logísticos.",
+      "source": "Reuters vía Investing.com Sudáfrica — 28 de diciembre, 8:44 p. m., Colombia; actualización 29 de diciembre, 4:26 a. m.",
+      "url": "https://za.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-4645134"
+    },
+    {
+      "id": 3,
+      "title": "El dólar repunta en Colombia",
+      "category": "Divisas",
+      "region": "Colombia",
+      "text": "El dólar cerró el lunes en tres mil cuatrocientos diecinueve pesos con cuarenta centavos, veinticuatro pesos con cuarenta centavos por encima del cierre anterior. El promedio negociado fue de tres mil cuatrocientos seis pesos con ochenta centavos, distinto de la tasa representativa del mercado de tres mil trescientos ochenta y seis pesos con sesenta centavos vigente ese día. Una depreciación sostenida del peso puede encarecer las importaciones y aumentar los ingresos en pesos de los exportadores, dependiendo de sus coberturas cambiarias.",
+      "source": "El Espectador — 28 de diciembre, 2:21 p. m., Colombia",
+      "url": "https://www.elespectador.com/economia/dolar-hoy-en-colombia-este-es-el-precio-de-la-moneda-el-28-de-diciembre/?outputType=amp"
+    }
+  ]
+}
