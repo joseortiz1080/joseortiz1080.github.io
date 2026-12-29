@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "latest": "2026-12-26",
+  "latest": "2026-12-29",
   "editions": [
+    {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "label": "Martes, 29 de diciembre de 2026",
+      "headline": "Mercados asiáticos, petróleo y dólar colombiano",
+      "stories": 3
+    },
     {
       "id": "2026-12-26",
       "date": "2026-12-26",
